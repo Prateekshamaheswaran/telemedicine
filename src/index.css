@@ -1,0 +1,56 @@
+.form-section{
+  display: flex;
+  flex-direction: column ;
+  gap:20px 0px;
+}
+input{
+  padding:10px;
+  border: 1px solid #902f4b;
+  border-radius: 5px;
+  color: purple
+}
+button{
+  padding:10px;
+  background-color: darkorchid;
+  color:white;
+  border-radius: 50px;
+}
+.container{
+  width: 50%;
+  margin: auto;
+  border: 1px solid rgb(42, 6, 6);
+  padding: 50px 20px;
+}
+.expences{
+  border: 1px solid rgb(114, 40, 104);
+}
+.income{
+  border: 1px solid rgb(222, 98, 239);
+}
+.balance-container{
+  display:flex;
+  justify-content: space-around;
+  background-color: rgb(218, 109, 226);
+  padding: 25px 25px;
+}
+.expense-container{
+  background-color: rgb(233, 240, 240);
+  color:red;
+  text-align: center ;
+  padding: 25px;
+  border-radius: 5px;
+}
+.income-container{
+  background-color: rgb(223, 230, 230);
+  color:green;
+  text-align: center ;
+  padding: 25px;
+  border-radius: 5px;
+}
+.bal-container{
+  background-color: rgb(222, 233, 222);
+  color:blue;
+  text-align: center ;
+  padding: 25px;
+  border-radius: 5px;
+}
